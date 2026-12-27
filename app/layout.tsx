@@ -3,12 +3,18 @@ import { DrawerProvider } from "@/components/glossary-provider";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { ToolIntro } from "@/components/tool-intro";
+import { pagesOrigin } from "@/lib/site-path";
 import "./globals.css";
 
+// Link previews: app/opengraph-image.png supplies the image, and crawlers need
+// its URL to be absolute, which metadataBase takes care of.
 export const metadata: Metadata = {
+  metadataBase: new URL(pagesOrigin),
   title: "Entra Token Lab · New Frontier Security",
   description:
     "Watch a Microsoft Entra sign-in hand off its authorization code, ID token, access token, and refresh token. A New Frontier Security tool.",
+  openGraph: { type: "website", siteName: "New Frontier Security" },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {
