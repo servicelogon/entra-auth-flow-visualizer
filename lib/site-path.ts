@@ -1,4 +1,5 @@
 /** Project site: https://servicelogon.github.io/entra-auth-flow-visualizer/ */
+export const pagesOrigin = "https://servicelogon.github.io";
 export const pagesBasePath = "/entra-auth-flow-visualizer";
 
 /**
